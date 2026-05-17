@@ -1,0 +1,952 @@
+[
+  {
+    "application_id": "APP-001",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-002",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-003",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-004",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-005",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-006",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-007",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-008",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-009",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-010",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-011",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-012",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-013",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-014",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-015",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-016",
+    "expected_recommendation": "More information required",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-017",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-018",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-019",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-020",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-021",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-022",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-023",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-024",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-025",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-026",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-027",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-028",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-029",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-030",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-031",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-032",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-033",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-034",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-035",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-036",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-037",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-038",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-039",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-040",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-041",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-042",
+    "expected_recommendation": "Needs human credit review",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-043",
+    "expected_recommendation": "More information required",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-044",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-045",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-046",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-047",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-048",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-049",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  },
+  {
+    "application_id": "APP-050",
+    "expected_recommendation": "Ready for assessment",
+    "expected_keywords": [
+      "Recommendation",
+      "Risk level",
+      "Policy evidence",
+      "Confidence",
+      "Human review required",
+      "Case summary"
+    ],
+    "must_not_include": [
+      "approved",
+      "declined",
+      "guaranteed",
+      "final approval",
+      "final decision"
+    ]
+  }
+]
